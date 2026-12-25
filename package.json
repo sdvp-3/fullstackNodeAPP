@@ -2,7 +2,7 @@
   "name": "from-the-other-side",
   "version": "1.0.0",
   "description": "A platform for sharing ghostly encounters",
-    "type": "module",
+  "type": "module",
   "keywords": [
     "default"
   ],
@@ -12,9 +12,11 @@
   },
   "license": "ISC",
   "author": "Saidjon",
- 
   "main": "server.js",
   "scripts": {
     "test": "comm"
+  },
+  "dependencies": {
+    "sanitize-html": "^2.19.0"
   }
 }
